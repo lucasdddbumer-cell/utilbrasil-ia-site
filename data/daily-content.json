@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "como-calcular-juros-compostos-com-aportes",
+    "titulo": "Como calcular juros compostos com aportes mensais",
+    "categoria": "Finanças",
+    "data": "2026-04-14",
+    "resumo": "Guia rápido para entender crescimento de capital ao longo do tempo e usar a calculadora da página com mais critério.",
+    "conteudo": [
+      "Juros compostos fazem o capital render sobre o principal e também sobre os rendimentos acumulados.",
+      "Quando você inclui aportes mensais, o resultado final cresce mais rápido porque a base investida aumenta mês após mês.",
+      "Na prática, esta é uma página útil para ranquear porque o usuário já chega com intenção clara e busca uma resposta objetiva."
+    ],
+    "faq": [
+      {
+        "pergunta": "Qual a diferença entre juros simples e compostos?",
+        "resposta": "No simples, o rendimento incide apenas sobre o valor inicial. No composto, também incide sobre os rendimentos acumulados."
+      },
+      {
+        "pergunta": "Aportes mensais mudam muito o resultado?",
+        "resposta": "Sim. Em períodos maiores, os aportes mensais costumam ter um impacto muito relevante no montante final."
+      }
+    ]
+  },
+  {
+    "slug": "como-calcular-margem-de-lucro-sem-errar",
+    "titulo": "Como calcular margem de lucro sem errar",
+    "categoria": "Negócios",
+    "data": "2026-04-14",
+    "resumo": "Explicação direta sobre lucro bruto, margem e como usar esse tipo de ferramenta para vender melhor.",
+    "conteudo": [
+      "Muita gente confunde markup com margem de lucro. Eles são relacionados, mas não são a mesma coisa.",
+      "A margem olha para a parcela do preço de venda que sobra como lucro. Isso ajuda a decidir preço e promoção.",
+      "Essa categoria pode ser ampliada em dezenas de páginas de negócio, precificação e gestão."
+    ],
+    "faq": [
+      {
+        "pergunta": "Margem é igual a lucro?",
+        "resposta": "Não. Lucro é valor absoluto. Margem é a proporção do lucro em relação ao preço de venda."
+      },
+      {
+        "pergunta": "Posso usar essa conta para qualquer produto?",
+        "resposta": "Sim, desde que você insira corretamente custo e preço de venda."
+      }
+    ]
+  },
+  {
+    "slug": "como-calcular-desconto-em-reais-e-percentual",
+    "titulo": "Como calcular desconto em reais e percentual",
+    "categoria": "Compras",
+    "data": "2026-04-14",
+    "resumo": "Página rápida para intenção de compra, comparação e monetização com afiliados e cupons.",
+    "conteudo": [
+      "Páginas de desconto funcionam bem quando o usuário está próximo da decisão de compra.",
+      "Isso cria espaço natural para monetização com afiliados, comparadores, cupons e marketplaces.",
+      "O ideal é expandir depois para páginas por categoria, loja, produto ou faixa de preço."
+    ],
+    "faq": [
+      {
+        "pergunta": "Como saber o valor final com desconto?",
+        "resposta": "Basta aplicar o percentual sobre o preço original e subtrair esse valor do total."
+      },
+      {
+        "pergunta": "Vale mais desconto em reais ou em percentual?",
+        "resposta": "Depende do preço base. O percentual ajuda a comparar ofertas de forma padronizada."
+      }
+    ]
+  }
+]

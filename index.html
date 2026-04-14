@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UtilBrasil IA — Ferramentas e conteúdos automáticos</title>
+  <meta name="description" content="Site automatizado com IA focado em ferramentas úteis, páginas programáticas e monetização com anúncios, afiliados e produtos digitais." />
+  <link rel="canonical" href="https://example.com/" />
+  <meta property="og:title" content="UtilBrasil IA" />
+  <meta property="og:description" content="Ferramentas úteis, páginas escaláveis e conteúdo automatizado com IA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"UtilBrasil IA",
+    "url":"https://example.com/",
+    "potentialAction":{
+      "@type":"SearchAction",
+      "target":"https://example.com/?q={search_term_string}",
+      "query-input":"required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">UtilBrasil IA</div>
+      <nav>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#conteudos">Conteúdos</a>
+        <a href="#monetizacao">Monetização</a>
+        <a href="#plano">Plano</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">MVP pronto para automação diária</span>
+          <h1>Um site feito para ganhar tráfego com utilidade real</h1>
+          <p class="lead">Em vez de blog genérico, este modelo combina <strong>ferramentas</strong>, <strong>páginas programáticas</strong> e <strong>conteúdo automatizado com IA</strong> para crescer de forma mais segura.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#ferramentas">Ver ferramentas</a>
+            <a class="btn btn-secondary" href="#monetizacao">Como monetizar</a>
+          </div>
+          <ul class="hero-points">
+            <li>Publicação diária automatizada</li>
+            <li>Espaços prontos para anúncios</li>
+            <li>Blocos para afiliados e captura de leads</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <h2>Estrutura recomendada</h2>
+          <div class="kpis">
+            <div><span>01</span><small>Ferramentas que resolvem problemas</small></div>
+            <div><span>02</span><small>Páginas long-tail geradas por dados</small></div>
+            <div><span>03</span><small>Automação diária com workflow</small></div>
+          </div>
+          <p class="note">Este site já vem com scripts para gerar conteúdos diários e montar páginas HTML estáticas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ad-bar container">
+      <div class="ad-slot">Espaço para AdSense / parceiro direto 970x250</div>
+    </section>
+
+    <section id="ferramentas" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ferramentas que podem trazer tráfego recorrente</h2>
+          <p>Estas utilidades geram visitas com intenção clara e são fáceis de ampliar em dezenas de variações.</p>
+        </div>
+
+        <div class="tools-grid">
+          <article class="card tool-card">
+            <h3>Calculadora de juros compostos</h3>
+            <label>Valor inicial (R$)<input type="number" id="jcPrincipal" value="1000" /></label>
+            <label>Aporte mensal (R$)<input type="number" id="jcMonthly" value="500" /></label>
+            <label>Juros ao mês (%)<input type="number" step="0.01" id="jcRate" value="1" /></label>
+            <label>Meses<input type="number" id="jcMonths" value="24" /></label>
+            <button class="btn btn-primary" onclick="calcJuros()">Calcular</button>
+            <div id="jcResult" class="result"></div>
+            <div class="affiliate-box">Área ideal para afiliado: corretora, conta digital, curso de finanças</div>
+          </article>
+
+          <article class="card tool-card">
+            <h3>Calculadora de margem de lucro</h3>
+            <label>Custo do produto (R$)<input type="number" id="mlCost" value="50" /></label>
+            <label>Preço de venda (R$)<input type="number" id="mlPrice" value="90" /></label>
+            <button class="btn btn-primary" onclick="calcMargem()">Calcular</button>
+            <div id="mlResult" class="result"></div>
+            <div class="affiliate-box">Área ideal para afiliado: maquininhas, ERP, plataformas de loja</div>
+          </article>
+
+          <article class="card tool-card">
+            <h3>Calculadora de desconto</h3>
+            <label>Preço original (R$)<input type="number" id="dcOriginal" value="199" /></label>
+            <label>Desconto (%)<input type="number" id="dcPercent" value="15" /></label>
+            <button class="btn btn-primary" onclick="calcDesconto()">Calcular</button>
+            <div id="dcResult" class="result"></div>
+            <div class="affiliate-box">Área ideal para afiliado: e-commerce, cupons, comparadores</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="conteudos" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Conteúdos automáticos do dia</h2>
+          <p>Os cards abaixo são alimentados pelo arquivo <code>data/daily-content.json</code>. O workflow diário atualiza isso sozinho.</p>
+        </div>
+        <div id="dailyPosts" class="posts-grid"></div>
+      </div>
+    </section>
+
+    <section id="monetizacao" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Monetização em ordem de prioridade</h2>
+          <p>Comece simples e só aumente a complexidade quando o tráfego validar o nicho.</p>
+        </div>
+        <div class="money-grid">
+          <article class="card">
+            <h3>1. Anúncios display</h3>
+            <p>Use os blocos de anúncio nas páginas com mais visitas. É a porta de entrada mais simples.</p>
+          </article>
+          <article class="card">
+            <h3>2. Afiliados</h3>
+            <p>Ofereça produtos ou serviços alinhados à intenção da página. Ex.: corretoras, ERPs, cursos, SaaS.</p>
+          </article>
+          <article class="card">
+            <h3>3. Leads</h3>
+            <p>Capte contato para vender consultoria, serviço local, orçamento ou parceria comercial.</p>
+          </article>
+          <article class="card">
+            <h3>4. Produto digital</h3>
+            <p>Depois do tráfego, lance planilha, mini curso, checklist premium ou pack de templates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plano" class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <h2>Plano de crescimento em 90 dias</h2>
+          <ol class="steps">
+            <li><strong>Semana 1:</strong> publicar o site e indexar Search Console.</li>
+            <li><strong>Semanas 2–4:</strong> subir 30 a 60 páginas úteis baseadas em dados.</li>
+            <li><strong>Mês 2:</strong> analisar páginas com clique e expandir o que funcionou.</li>
+            <li><strong>Mês 3:</strong> ativar anúncios, afiliados e captura de leads.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>O que este pacote já inclui</h3>
+          <ul class="checklist">
+            <li>Homepage pronta</li>
+            <li>Scripts de geração de conteúdo</li>
+            <li>Geração de páginas estáticas</li>
+            <li>Sitemap e robots</li>
+            <li>Workflow diário para GitHub Actions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>UtilBrasil IA</strong>
+        <p>Modelo de site automatizado com foco em utilidade, SEO e monetização.</p>
+      </div>
+      <div>
+        <a href="/robots.txt">robots.txt</a>
+        <a href="/sitemap.xml">sitemap.xml</a>
+        <a href="/ads.txt">ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
